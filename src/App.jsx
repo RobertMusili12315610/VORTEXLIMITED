@@ -6,8 +6,7 @@ const SECTIONS = ['Home', 'About', 'Skills', 'Work', 'Contact']
 
 // TODO: put the real client site URLs here
 const WORK = [
-  { img: '/images/work1.webp', w: 700, h: 161, alt: 'Portfolio website preview', title: 'PORTFOLIO', url: '#', cta: 'CLICK THIS CARD TO VIEW THE PORTFOLIO' },
-  { img: '/images/work7.webp', w: 700, h: 318, alt: 'Hospital management system preview', title: 'HOSPITAL MANAGEMENT SYSTEM', url: '#', cta: 'CLICK THIS CARD TO VIEW THE HOSPITAL MANAGEMENT SYSTEM' },
+  { img: '/images/work1.webp', w: 700, h: 161, alt: 'Portfolio website preview', title: 'PORTFOLIO', url: '#', cta: 'CLICK THIS CARD TO VIEW THE PORTFOLIO' }
 ]
 
 const SKILLS = [
